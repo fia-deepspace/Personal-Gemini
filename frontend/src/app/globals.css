@@ -1,0 +1,76 @@
+:root {
+  /* HSL Cream-White Tailored Primitives */
+  --bg-primary-h: 38;
+  --bg-primary-s: 20%;
+  --bg-primary-l: 96%;
+
+  /* Dark Charcoal Accent */
+  --accent-h: 24;
+  --accent-s: 10%;
+  --accent-l: 22%;
+
+  /* Minimalist Warm Neutral Tokens */
+  --bg-primary: hsl(var(--bg-primary-h), var(--bg-primary-s), var(--bg-primary-l));
+  --text-primary: #2C2A29;      /* Elegant warm charcoal */
+  --text-secondary: #6B6764;    /* Soothing brownish grey */
+  --text-muted: #9E9A95;        /* Light clay grey for metadata */
+  
+  --border-subtle: rgba(44, 42, 41, 0.08); /* Minimal separators */
+  --surface-glass: rgba(255, 255, 255, 0.75);
+  --surface-glass-solid: #ffffff;
+  
+  /* Semantic Accent Variables (Matte Minimalist) */
+  --accent-primary: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+  --accent-primary-hover: hsl(var(--accent-h), var(--accent-s), calc(var(--accent-l) + 8%));
+  --accent-primary-glow: rgba(44, 42, 41, 0.05);
+  
+  /* Montserrat Font Loading */
+  --font-sans: var(--font-montserrat), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-canela), Georgia, serif;
+  --font-mono: Courier, monospace;
+}
+
+/* Base resets & layout styling */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.01em;
+}
+
+/* 3-Pane Dashboard Layout wrapper */
+.appContainer {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  position: relative;
+  background: var(--bg-primary);
+}
+
+/* Dynamic Animation Presets */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fadeIn {
+  animation: fadeIn 300ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

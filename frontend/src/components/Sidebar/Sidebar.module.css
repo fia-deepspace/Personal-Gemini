@@ -1,0 +1,72 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 16px);
+  background: var(--bg-primary);
+  width: 280px;
+  min-width: 280px;
+  transition: width 300ms cubic-bezier(0.4, 0, 0.2, 1), 
+              min-width 300ms cubic-bezier(0.4, 0, 0.2, 1),
+              margin 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  position: relative;
+  z-index: 10;
+  padding: 16px 0;
+  
+  border-radius: 12px;
+  margin: 8px 0 8px 8px;
+  border: 1px solid rgba(44, 42, 41, 0.09);
+  box-shadow: 0 2px 10px rgba(44, 42, 41, 0.02);
+  box-sizing: border-box;
+}
+
+.collapsed {
+  width: 72px;
+  min-width: 72px;
+}
+
+/* Top Header Row with only Collapse Button aligned to the right */
+.topHeader {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 14px 8px 14px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.topCollapseBtn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 120ms ease;
+}
+
+.topCollapseBtn:hover {
+  background: rgba(44, 42, 41, 0.04);
+  color: var(--text-primary);
+}
+
+.collapsedToggleBtn {
+  width: 100%;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 120ms ease;
+}
+
+.collapsedToggleBtn:hover {
+  color: var(--text-primary);
+}

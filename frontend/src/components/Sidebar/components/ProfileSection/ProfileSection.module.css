@@ -1,0 +1,280 @@
+.footerContainer {
+  position: relative;
+  width: 100%;
+  margin-top: auto;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px 0;
+  border-top: 1px solid var(--border-subtle);
+  height: 44px;
+  box-sizing: border-box;
+}
+
+.footerLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #2C2A29;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.avatarImg {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.profileInfo {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.profileName {
+  font-size: 0.8rem;
+  font-weight: 650;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.profileDivider {
+  color: var(--text-muted);
+}
+
+.profileWorkspace {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 80px;
+}
+
+.chevronDown {
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: transform 180ms ease;
+}
+
+.chevronRotated {
+  transform: rotate(180deg);
+}
+
+.collapseBtn {
+  background: transparent;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 120ms ease;
+  flex-shrink: 0;
+}
+
+.collapseBtn:hover {
+  background: rgba(44, 42, 41, 0.04);
+  color: var(--text-primary);
+}
+
+/* ---------------------------------------------------- */
+/* FLOATING PROFILE POP-UP DROPDOWN MENU                */
+/* ---------------------------------------------------- */
+
+.profileMenuPopover {
+  background: #ffffff;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(44, 42, 41, 0.08);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  z-index: 9999;
+  animation: floatUpMenu 180ms ease forwards;
+}
+
+@keyframes floatUpMenu {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.popoverHeader {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  padding: 8px 10px 4px 10px;
+  font-family: var(--font-sans);
+}
+
+.workspaceSection {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 4px;
+}
+
+.popoverWorkspaceItem {
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 150ms ease;
+}
+
+.popoverWorkspaceItem:hover {
+  background: rgba(44, 42, 41, 0.03);
+}
+
+.popoverWorkspaceActive {
+  background: rgba(44, 42, 41, 0.015);
+}
+
+.workspaceIconWrapper {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: rgba(44, 42, 41, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.workspaceIcon {
+  color: var(--text-secondary);
+}
+
+.workspaceMeta {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  text-align: left;
+}
+
+.workspaceName {
+  font-size: 0.78rem;
+  font-weight: 650;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.workspacePlan {
+  font-size: 0.66rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  line-height: 1.2;
+  margin-top: 1px;
+}
+
+.activeCheck {
+  color: #E0785C;
+}
+
+.popoverAvatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #EAE8E4;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.74rem;
+  font-weight: 700;
+  margin-right: 10px;
+}
+
+.popoverDivider {
+  height: 1px;
+  background: var(--border-subtle);
+  margin: 6px 4px;
+}
+
+.popoverActionItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 120ms ease;
+  width: 100%;
+}
+
+.popoverActionItem:hover {
+  background: rgba(44, 42, 41, 0.03);
+}
+
+.actionLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.actionIcon {
+  color: var(--text-muted);
+}
+
+.actionText {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.actionShortcut {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.actionChevron {
+  color: var(--text-muted);
+}
+
+.logoutAction:hover {
+  background: rgba(217, 83, 79, 0.04);
+}
+
+.logoutIcon {
+  color: #d9534f;
+}
+
+.logoutText {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #d9534f;
+}

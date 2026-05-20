@@ -1,0 +1,67 @@
+.landingContainer {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+  overflow-y: auto;
+  position: relative;
+}
+
+.landingContent {
+  width: 100%;
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.landingWelcome {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+  letter-spacing: -0.02em;
+}
+
+.tagsContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  width: 100%;
+}
+
+.tagPill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: #ffffff;
+  border: 1px solid rgba(44, 42, 41, 0.08);
+  border-radius: 20px;
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 120ms ease;
+}
+
+.tagPill:hover {
+  background: rgba(44, 42, 41, 0.03);
+  border-color: rgba(44, 42, 41, 0.12);
+  color: var(--text-primary);
+  transform: translateY(-0.5px);
+}
+
+.tagIcon {
+  color: var(--text-muted);
+}
+
+.tagPill:hover .tagIcon {
+  color: #E0785C;
+}
