@@ -27,16 +27,16 @@
 ## 📸 Gallery
 
 ### Dashboard & Chat Interface
-![Chat Dashboard](./public/application_images/1.png)
+![Chat Dashboard](./frontend/public/application_images/1.png)
 
 ### Agent Configuration & Management
-![Agent Configuration](./public/application_images/2.png)
+![Agent Configuration](./frontend/public/application_images/2.png)
 
 ### Project Organization
-![Projects](./public/application_images/3.png)
+![Projects](./frontend/public/application_images/3.png)
 
 ### Knowledge Base Explorer
-![Knowledge Base](./public/application_images/4.png)
+![Knowledge Base](./frontend/public/application_images/4.png)
 
 ---
 
